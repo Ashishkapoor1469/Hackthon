@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Bus } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import modi from "@/assets/modi.png";
 import crop from "@/assets/t.png";
@@ -22,7 +22,6 @@ export default function Hero() {
   const rRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    // Use gsap.set for initial state — avoids Tailwind opacity-0 / GSAP conflict
     gsap.set(
       [eyebrowRef.current, headlineRef.current, descRef.current, ctaRef.current],
       { opacity: 0, y: 30, force3D: true }
@@ -35,27 +34,23 @@ export default function Hero() {
     const ctx = gsap.context(() => {
       const tl = gsap.timeline({ defaults: { ease: "power2.out", force3D: true } });
 
-      // Left content stagger — kept simple for smoothness
       tl.to(eyebrowRef.current, { opacity: 1, y: 0, duration: 0.5 })
         .to(headlineRef.current, { opacity: 1, y: 0, duration: 0.6 }, "-=0.3")
         .to(descRef.current, { opacity: 1, y: 0, duration: 0.5 }, "-=0.3")
         .to(ctaRef.current, { opacity: 1, y: 0, duration: 0.45 }, "-=0.25");
 
-      // Card slides in
       tl.to(
         cardRef.current,
         { opacity: 1, x: 0, duration: 0.7, ease: "power3.out" },
         "-=0.6"
       );
 
-      // Badge pops up
       tl.to(
         badgeRef.current,
         { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.4)" },
         "-=0.25"
       );
 
-      // Decorative images fade in
       if (cropRef.current) {
         tl.to(cropRef.current, { opacity: 0.2, x: 0, duration: 0.6 }, "-=0.4");
       }
@@ -63,7 +58,6 @@ export default function Hero() {
         tl.to(rRef.current, { opacity: 0.2, x: 0, duration: 0.6 }, "<");
       }
 
-      // Smooth infinite float — GPU-only transform, no opacity
       gsap.to(cardRef.current, {
         y: -8,
         duration: 3,
@@ -115,7 +109,6 @@ export default function Hero() {
     <section className="w-full bg-[#f6f7f2] py-12 md:py-20 px-4 md:px-10">
       <div className="max-w-7xl mx-auto flex flex-col-reverse md:flex-row gap-10 items-center">
 
-        {/* LEFT CONTENT */}
         <div>
           <p ref={eyebrowRef} className="text-green-700 font-medium mb-4 text-sm md:text-base">
             {t("Directly from the Earth")}
@@ -155,8 +148,6 @@ export default function Hero() {
             </a>
           </div>
         </div>
-
-        {/* Decorative Side Images */}
         <div className="hidden md:block">
           <div ref={cropRef} className="absolute left-0 top-1/3 -translate-y-1/2 will-change-transform">
             <Image src={crop} alt="Crop" width={160} height={160} className="object-contain" />
@@ -166,7 +157,7 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* RIGHT IMAGE CARD */}
+
         <div className="relative sm:block hidden justify-center">
           <div ref={cardRef} className="relative bg-white rounded-3xl p-3 shadow-xl will-change-transform">
             <Image
@@ -179,12 +170,12 @@ export default function Hero() {
             />
           </div>
 
-          {/* Floating Badge */}
+    
           <div
             ref={badgeRef}
             className="absolute bottom-4 left-4 bg-white rounded-xl shadow-lg px-4 py-2 flex items-center gap-3 will-change-transform"
           >
-            <div className="bg-green-800 text-white p-2 rounded-full">🚚</div>
+            <div className="bg-green-800 text-white p-2 rounded-full"><Bus/></div>
             <div>
               <p className="text-sm font-semibold text-green-900">{t("Next Day Delivery")}</p>
               <p className="text-xs text-gray-500">{t("From farm to your doorstep")}</p>

@@ -5,10 +5,6 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-/**
- * Fade + slide up a container's children on scroll.
- * Returns a ref to attach to the wrapper element.
- */
 export function useStaggerReveal<T extends HTMLElement>(
   options: {
     y?: number;
@@ -17,7 +13,7 @@ export function useStaggerReveal<T extends HTMLElement>(
     delay?: number;
     start?: string;
     childSelector?: string;
-  } = {}
+  } = {},
 ) {
   const ref = useRef<T>(null);
   const {
@@ -51,7 +47,7 @@ export function useStaggerReveal<T extends HTMLElement>(
             start,
             once: true,
           },
-        }
+        },
       );
     }, el);
 
@@ -61,11 +57,8 @@ export function useStaggerReveal<T extends HTMLElement>(
   return ref;
 }
 
-/**
- * Simple fade + slide for a single element on mount (no scroll).
- */
 export function useFadeIn<T extends HTMLElement>(
-  options: { y?: number; duration?: number; delay?: number } = {}
+  options: { y?: number; duration?: number; delay?: number } = {},
 ) {
   const ref = useRef<T>(null);
   const { y = 30, duration = 0.8, delay = 0 } = options;
@@ -77,7 +70,7 @@ export function useFadeIn<T extends HTMLElement>(
       gsap.fromTo(
         el,
         { opacity: 0, y },
-        { opacity: 1, y: 0, duration, delay, ease: "power3.out" }
+        { opacity: 1, y: 0, duration, delay, ease: "power3.out" },
       );
     }, el);
     return () => ctx.revert();

@@ -32,7 +32,6 @@ export default function CartPage() {
   const handleCheckout = () => {
     if (cart.length === 0) return;
     
-    // Group orders nicely for the WhatsApp message
     const orderItems = cart.map(item => `${item.quantity}x ${item.name} (${item.unit}) - ₹${parseFloat(item.price) * item.quantity}`).join('\n');
     let message = `*NEW ORDER ALERT - Digital Mandi*\n\n*Items:*\n${orderItems}\n\n*Total Order Value:* ₹${finalTotal}`;
     
@@ -42,8 +41,7 @@ export default function CartPage() {
       message += `\n\n*Delivery Details:* Please ask customer for address.`;
     }
 
-    // Usually you'd send to a central number, or loop and send to individual farmers. We use a central mock number here.
-    const platformWhatsAppNumber = "919999999999"; 
+    const platformWhatsAppNumber = "917876434169"; 
     window.open(`https://wa.me/${platformWhatsAppNumber}?text=${encodeURIComponent(message)}`, "_blank");
     clearCart();
   };
@@ -68,7 +66,6 @@ export default function CartPage() {
       <h1 className="text-4xl md:text-5xl font-black text-[#1A2E1A] tracking-tight mb-8">Your Basket</h1>
       
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-14">
-        {/* Cart Items List */}
         <div className="lg:col-span-2 flex flex-col gap-6">
           {cart.map((item) => (
             <div key={item.id} className="bg-white border text-sm border-[#EBE6DD] rounded-[1.5rem] sm:rounded-[2rem] p-3 sm:p-5 flex flex-row items-start sm:items-center gap-3 sm:gap-5 shadow-sm">
@@ -98,7 +95,6 @@ export default function CartPage() {
           ))}
         </div>
 
-        {/* Checkout Panel */}
         <div className="lg:col-span-1">
           <div className="bg-white border border-[#EBE6DD] rounded-[2rem] p-6 sm:p-8 shadow-sm sticky top-24">
              <h2 className="text-2xl font-black text-[#1A2E1A] mb-6">Order Summary</h2>

@@ -22,7 +22,7 @@ export default function ImpactSection() {
     const el = sectionRef.current;
     if (!el) return;
 
-    // Set initial states
+  
     gsap.set(leftRef.current, { opacity: 0, x: -50, force3D: true });
     gsap.set(rightRef.current, { opacity: 0, x: 50, force3D: true });
 
@@ -39,7 +39,7 @@ export default function ImpactSection() {
         scrollTrigger: trigger,
       });
 
-      // Counter animations
+
       const counters = [
         { ref: stat1Ref, end: 150, format: (v: number) => `${Math.floor(v)}+` },
         { ref: stat2Ref, end: 12, format: (v: number) => `${Math.floor(v)}K+` },
@@ -68,7 +68,6 @@ export default function ImpactSection() {
     <section ref={sectionRef} className="w-full bg-[#f6f7f2] py-16 px-4 md:px-10">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center bg-green-50 rounded-3xl p-6 md:p-10 shadow-sm">
 
-        {/* LEFT CONTENT */}
         <div ref={leftRef} className="will-change-transform">
           <h2 className="text-3xl md:text-5xl font-extrabold text-green-900 mb-4">
             {t("Empowering Rural Communities.")}
@@ -88,7 +87,6 @@ export default function ImpactSection() {
             )}
           </p>
 
-          {/* STATS */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6">
             <div>
               <p ref={stat1Ref} className="text-2xl md:text-3xl font-bold text-green-900">0+</p>
@@ -105,7 +103,6 @@ export default function ImpactSection() {
           </div>
         </div>
 
-        {/* RIGHT IMAGE */}
         <div ref={rightRef} className="relative will-change-transform">
           <div className="rounded-3xl overflow-hidden shadow-lg">
             <Image

@@ -28,7 +28,7 @@ export async function POST(request: Request) {
       data = JSON.parse(fileContents);
     }
     
-    // Add new product with standard ID
+
     const product = {
       ...newProduct,
       id: Date.now().toString()

@@ -14,7 +14,6 @@ export default function SustainabilityPage() {
   const cardsRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    // Set initial states
     if (heroRef.current) {
       gsap.set(Array.from(heroRef.current.children), { opacity: 0, y: 30, force3D: true });
     }

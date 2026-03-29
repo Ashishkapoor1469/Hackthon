@@ -14,7 +14,6 @@ export default function ContactPage() {
   const formRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    // Set initial states via GSAP — no Tailwind opacity-0 conflict
     gsap.set(headerRef.current, { opacity: 0, y: 30, force3D: true });
     if (cardsRef.current) gsap.set(Array.from(cardsRef.current.children), { opacity: 0, y: 40, force3D: true });
     gsap.set(formRef.current, { opacity: 0, y: 35, force3D: true });
@@ -54,8 +53,8 @@ export default function ContactPage() {
           </div>
           <h2 className="text-xl font-bold text-green-950 mt-2">{t("Phone")}</h2>
           <p className="text-gray-600 text-sm">{t("Give us a call anytime from 9 AM to 6 PM (Mon-Sat).")}</p>
-          <a href="tel:+919999999999" className="text-green-700 font-black text-lg hover:text-green-800 transition-colors mt-auto">
-            +91 99999 99999
+          <a href="tel:+917876434169" className="text-green-700 font-black text-lg hover:text-green-800 transition-colors mt-auto">
+            +91 7876434169
           </a>
         </div>
 

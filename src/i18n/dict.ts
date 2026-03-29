@@ -1,12 +1,10 @@
 export const hiDict: Record<string, string> = {
-  // ── Navbar ──────────────────────────────────────────────────────────
   "Market": "बाज़ार",
   "Farmers": "किसान",
   "Sustainability": "स्थिरता",
   "Contact Us": "हमसे संपर्क करें",
   "Home": "होम",
 
-  // ── Hero ─────────────────────────────────────────────────────────────
   "Directly from the Earth": "सीधे धरती से",
   "Buy Fresh": "ताज़ा खरीदें",
   "Directly from": "सीधे",
@@ -18,7 +16,6 @@ export const hiDict: Record<string, string> = {
   "Next Day Delivery": "अगले दिन डिलीवरी",
   "From farm to your doorstep": "खेत से आपके दरवाज़े तक",
 
-  // ── Home – Why Choose ─────────────────────────────────────────────────
   "Why Choose Digital Mandi?": "डिजिटल मंडी क्यों चुनें?",
   "Fairer Prices": "उचित कीमतें",
   "Farmers earn an average of 40% more while you pay 20% less by removing urban distributors.":
@@ -31,7 +28,6 @@ export const hiDict: Record<string, string> = {
     "आप किसान की डायरेक्टरी देखें, उनकी प्रक्रियाएं सत्यापित करें और पूर्ण विश्वास के साथ स्थानीय सामग्री खरीदें।",
   "Fresh from Farmers": "किसानों से ताज़ा",
 
-  // ── Impact Section ────────────────────────────────────────────────────
   "Empowering Rural Communities.": "ग्रामीण समुदायों को सशक्त बनाना।",
   "Digital Mandi is more than just a marketplace. We directly connect farmers to buyers, eliminating middlemen and increasing farmer income. Our platform supports sustainable agriculture while delivering fresh produce to consumers at fair prices.":
     "डिजिटल मंडी सिर्फ एक बाज़ार से कहीं अधिक है। हम किसानों को सीधे खरीदारों से जोड़ते हैं, बिचौलियों को हटाते हैं और किसानों की आय बढ़ाते हैं।",
@@ -41,7 +37,6 @@ export const hiDict: Record<string, string> = {
   "Farmers Onboarded": "किसान जुड़े",
   "Total Sales": "कुल बिक्री",
 
-  // ── Products Page ─────────────────────────────────────────────────────
   "Direct Marketplace": "सीधा बाज़ार",
   "Browse completely fresh produce delivered straight from the farm.": "सीधे खेत से वितरित ताज़ा उपज ब्राउज़ करें।",
   "All Categories": "सभी श्रेणियां",
@@ -51,14 +46,12 @@ export const hiDict: Record<string, string> = {
   "No middlemen, no hidden fees.": "कोई बिचौलिया नहीं, कोई छिपी हुई फीस नहीं।",
   "Buy Direct Now": "सीधे अभी खरीदें",
 
-  // ── Product Detail ────────────────────────────────────────────────────
   "Back to Products": "उत्पादों पर वापस जाएं",
   "Verified Farm Fresh": "सत्यापित खेत से ताज़ा",
   "About this Produce": "इस उत्पाद के बारे में",
   "Grown By": "इनके द्वारा उगाया गया",
   "Call Farmer": "किसान को कॉल करें",
 
-  // ── Sustainability ────────────────────────────────────────────────────
   "Our Ecological Promise": "हमारा पारिस्थितिक वचन",
   "Digital Mandi isn't just about better prices.":
     "डिजिटल मंडी सिर्फ बेहतर कीमतों के बारे में नहीं है।",
@@ -76,7 +69,6 @@ export const hiDict: Record<string, string> = {
     "हर सीधी खरीद एक स्वस्थ कृषि पारिस्थितिकी तंत्र के लिए वोट है। आइए अंतर पैदा करें।",
   "Start Shopping": "खरीदारी शुरू करें",
 
-  // ── Contact Page ──────────────────────────────────────────────────────
   "We are here to help you get the best farm produce. Reach out to our team for any inquiries, support, or feedback.":
     "हम यहाँ आपको सर्वोत्तम खेत उपज दिलाने में मदद करने के लिए हैं। किसी भी पूछताछ, सहायता या फीडबैक के लिए हमसे संपर्क करें।",
   "Phone": "फ़ोन",
@@ -91,11 +83,9 @@ export const hiDict: Record<string, string> = {
   "Message": "संदेश",
   "Send Message": "संदेश भेजें",
 
-  // ── Actions ───────────────────────────────────────────────────────────
   "Call": "कॉल करें",
   "WhatsApp": "व्हाट्सएप",
 
-  // ── Footer ────────────────────────────────────────────────────────────
   "Direct from Farm to Customer. Supporting rural agriculture through fair pricing.":
     "खेत से सीधे ग्राहक तक। उचित मूल्य निर्धारण के माध्यम से ग्रामीण कृषि का समर्थन करना।",
   "Quick Links": "त्वरित लिंक",

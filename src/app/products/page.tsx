@@ -26,7 +26,6 @@ export default function ProductsPage() {
       .then((data) => { setProducts(data); setLoading(false); });
   }, []);
 
-  // Entrance animations on mount
   useEffect(() => {
     gsap.set(headerRef.current, { opacity: 0, y: 28, force3D: true });
     gsap.set(searchRef.current, { opacity: 0, y: 18, force3D: true });
@@ -46,7 +45,6 @@ export default function ProductsPage() {
     return () => ctx.revert();
   }, []);
 
-  // Animate grid cards when loaded or filter/search changes
   useEffect(() => {
     if (!loading && gridRef.current) {
       const items = Array.from(gridRef.current.children);

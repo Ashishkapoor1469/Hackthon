@@ -74,7 +74,6 @@ export default function ProductDetail({
 
   return (
     <main className="pb-24 px-4 sm:px-6 w-full pt-8 flex flex-col gap-10 max-w-6xl mx-auto">
-      {/* Back Button */}
       <Link
         href="/products"
         className="inline-flex items-center gap-2 text-green-800 font-bold hover:text-green-600 transition-colors bg-green-50/50 w-fit px-5 py-3 rounded-2xl border border-green-200/50 hover:bg-green-100 shadow-sm"
@@ -93,7 +92,6 @@ export default function ProductDetail({
           />
         </div>
 
-        {/* Details */}
         <div className="flex flex-col">
           <div className="mb-4 inline-flex">
             <span className="bg-green-100/80 text-green-800 text-xs font-black px-4 py-2 rounded-full border border-green-200 uppercase tracking-widest shadow-sm">
@@ -123,7 +121,6 @@ export default function ProductDetail({
             </p>
           </div>
 
-          {/* Farmer Card */}
           <div className="bg-white rounded-[2rem] p-6 sm:p-8 shadow-sm border border-[#EBE6DD] mb-8 relative overflow-hidden group hover:border-green-200 transition-colors">
             <div className="absolute top-0 left-0 w-3 h-full bg-green-600"></div>
             <h3 className="text-xs uppercase tracking-widest font-black text-green-800/80 mb-5 flex items-center gap-2">
@@ -142,7 +139,6 @@ export default function ProductDetail({
             </div>
           </div>
 
-          {/* E-Commerce Actions */}
           <div className="mt-auto bg-gray-50 p-4 border border-gray-200 rounded-[2rem] flex flex-col gap-4 shadow-inner">
              
              {/* Quantity & Cart */}
@@ -162,7 +158,6 @@ export default function ProductDetail({
                </button>
              </div>
 
-             {/* Direct Contact */}
              <div className="flex gap-4 border-t border-gray-200 pt-4">
               <a
                 href={`https://wa.me/${product.phone.replace("+", "")}?text=${whatsappMessage}`}

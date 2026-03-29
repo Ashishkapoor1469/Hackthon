@@ -28,7 +28,6 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
-    // Set initial states
     gsap.set(whyTitleRef.current, { opacity: 0, y: 25, force3D: true });
     if (whyCardsRef.current) gsap.set(Array.from(whyCardsRef.current.children), { opacity: 0, y: 40, force3D: true });
     gsap.set(productsTitleRef.current, { opacity: 0, y: 20, force3D: true });
@@ -72,7 +71,6 @@ export default function Home() {
     <div className="flex flex-col min-h-screen relative pt-4 pb-16 w-full overflow-x-hidden">
       <Hero />
 
-      {/* Why Choose Digital Mandi */}
       <div className="max-w-6xl mx-auto px-4 w-full mb-12 sm:mb-20">
         <div className="bg-white rounded-[2rem] shadow-sm border border-[#EBE6DD] p-8 md:p-12">
           <h2 ref={whyTitleRef} className="text-center text-3xl font-black text-[#1A2E1A] mb-10 tracking-tight will-change-transform">
@@ -115,7 +113,6 @@ export default function Home() {
 
       <ImpactSection />
 
-      {/* Products Section */}
       <div className="max-w-6xl mx-auto px-4 w-full" id="products">
         <div ref={productsTitleRef} className="flex items-baseline justify-between mb-8 border-b border-gray-100 pb-4 will-change-transform">
           <div className="flex items-center gap-3">

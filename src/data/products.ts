@@ -9,7 +9,7 @@ export const products = [
     farmerName: "Ramesh Singh",
     village: "Karnal",
     district: "Haryana",
-    phone: "+919876543210"
+    phone: "+917876434169"
   },
   {
     id: "2",
@@ -21,7 +21,7 @@ export const products = [
     farmerName: "Anita Devi",
     village: "Nashik",
     district: "Maharashtra",
-    phone: "+919876543211"
+    phone: "+917876434169"
   },
   {
     id: "3",
@@ -33,7 +33,7 @@ export const products = [
     farmerName: "Balwinder Singh",
     village: "Amritsar",
     district: "Punjab",
-    phone: "+919876543212"
+    phone: "+917876434169"
   },
   {
     id: "4",
@@ -45,7 +45,7 @@ export const products = [
     farmerName: "Shyam Rao",
     village: "Kodaikanal",
     district: "Tamil Nadu",
-    phone: "+919876543213"
+    phone: "+917876434169"
   },
   {
     id: "5",
@@ -57,7 +57,7 @@ export const products = [
     farmerName: "Kuldeep Yadav",
     village: "Haldwani",
     district: "Uttarakhand",
-    phone: "+919876543214"
+    phone: "+917876434169"
   },
   {
     id: "6",
@@ -69,6 +69,6 @@ export const products = [
     farmerName: "Gopal Patel",
     village: "Bhavnagar",
     district: "Gujarat",
-    phone: "+919876543215"
+    phone: "+917876434169"
   }
 ];

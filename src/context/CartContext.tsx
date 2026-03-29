@@ -1,5 +1,11 @@
 "use client";
-import React, { createContext, useContext, useState, useEffect, ReactNode } from "react";
+import React, {
+  createContext,
+  useContext,
+  useState,
+  useEffect,
+  ReactNode,
+} from "react";
 
 export type CartItem = {
   id: string;
@@ -28,21 +34,21 @@ export const CartProvider = ({ children }: { children: ReactNode }) => {
   const [cart, setCart] = useState<CartItem[]>([]);
   const [isInitialized, setIsInitialized] = useState(false);
 
-  // Load from localStorage on mount
   useEffect(() => {
     try {
       const stored = localStorage.getItem("digital_mandi_cart");
       if (stored) {
         setCart(JSON.parse(stored));
       }
-    } catch(e) { console.error("Could not load cart from localStorage"); }
+    } catch (e) {
+      console.error("Could not load cart from localStorage");
+    }
     setIsInitialized(true);
   }, []);
 
-  // Save to localStorage whenever cart changes
   useEffect(() => {
     if (isInitialized) {
-        localStorage.setItem("digital_mandi_cart", JSON.stringify(cart));
+      localStorage.setItem("digital_mandi_cart", JSON.stringify(cart));
     }
   }, [cart, isInitialized]);
 
@@ -53,7 +59,7 @@ export const CartProvider = ({ children }: { children: ReactNode }) => {
         return prev.map((item) =>
           item.id === newItem.id
             ? { ...item, quantity: item.quantity + newItem.quantity }
-            : item
+            : item,
         );
       }
       return [...prev, newItem];
@@ -70,14 +76,19 @@ export const CartProvider = ({ children }: { children: ReactNode }) => {
       return;
     }
     setCart((prev) =>
-      prev.map((item) => (item.id === id ? { ...item, quantity: newQuantity } : item))
+      prev.map((item) =>
+        item.id === id ? { ...item, quantity: newQuantity } : item,
+      ),
     );
   };
 
   const clearCart = () => setCart([]);
 
   const getCartTotal = () => {
-    return cart.reduce((total, item) => total + (parseFloat(item.price) * item.quantity), 0);
+    return cart.reduce(
+      (total, item) => total + parseFloat(item.price) * item.quantity,
+      0,
+    );
   };
 
   const getTotalItems = () => {
@@ -85,7 +96,17 @@ export const CartProvider = ({ children }: { children: ReactNode }) => {
   };
 
   return (
-    <CartContext.Provider value={{ cart, addToCart, removeFromCart, updateQuantity, clearCart, getCartTotal, getTotalItems }}>
+    <CartContext.Provider
+      value={{
+        cart,
+        addToCart,
+        removeFromCart,
+        updateQuantity,
+        clearCart,
+        getCartTotal,
+        getTotalItems,
+      }}
+    >
       {children}
     </CartContext.Provider>
   );

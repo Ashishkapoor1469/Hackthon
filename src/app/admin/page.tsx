@@ -7,7 +7,6 @@ export default function AdminPage() {
   const [password, setPassword] = useState('');
   const [products, setProducts] = useState<any[]>([]);
   
-  // Form state
   const [name, setName] = useState('');
   const [price, setPrice] = useState('');
   const [unit, setUnit] = useState('kg');
@@ -59,7 +58,6 @@ export default function AdminPage() {
       headers: { 'Content-Type': 'application/json' }
     });
     
-    // Reset form
     setName(''); setPrice(''); setFarmerName(''); setVillage(''); setDistrict(''); setPhone(''); setDescription(''); setImage('');
     fetchProducts();
     alert("Product added successfully! It is now live on the marketplace.");
@@ -164,7 +162,6 @@ export default function AdminPage() {
           </form>
         </div>
 
-        {/* Existing Products List */}
         <div className="lg:col-span-2 flex flex-col gap-4">
           <div className="bg-green-50 rounded-[2rem] p-6 sm:p-8 flex flex-col flex-grow h-full border border-green-200">
             <h2 className="text-2xl font-extrabold text-[#1A2E1A] mb-6 flex items-center gap-2">

@@ -9,6 +9,7 @@ import ImpactSection from "@/components/Impactpage";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
+
 gsap.registerPlugin(ScrollTrigger);
 
 export default function Home() {
@@ -69,8 +70,9 @@ export default function Home() {
 
   return (
     <div className="flex flex-col min-h-screen relative pt-4 pb-16 w-full overflow-x-hidden">
+  
       <Hero />
-
+ 
       <div className="max-w-6xl mx-auto px-4 w-full mb-12 sm:mb-20">
         <div className="bg-white rounded-[2rem] shadow-sm border border-[#EBE6DD] p-8 md:p-12">
           <h2 ref={whyTitleRef} className="text-center text-3xl font-black text-[#1A2E1A] mb-10 tracking-tight will-change-transform">
@@ -112,7 +114,7 @@ export default function Home() {
       </div>
 
       <ImpactSection />
-
+    
       <div className="max-w-6xl mx-auto px-4 w-full" id="products">
         <div ref={productsTitleRef} className="flex items-baseline justify-between mb-8 border-b border-gray-100 pb-4 will-change-transform">
           <div className="flex items-center gap-3">

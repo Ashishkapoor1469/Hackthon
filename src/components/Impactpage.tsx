@@ -66,6 +66,7 @@ export default function ImpactSection() {
 
   return (
     <section ref={sectionRef} className="w-full bg-[#f6f7f2] py-16 px-4 md:px-10">
+
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center bg-green-50 rounded-3xl p-6 md:p-10 shadow-sm">
 
         <div ref={leftRef} className="will-change-transform">

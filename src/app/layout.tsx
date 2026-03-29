@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import MobileTabBar from "@/components/MobileTabBar";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { CartProvider } from "@/context/CartContext";
+import BG from "@/components/backgroundimages";
 
 const inter = Inter({ subsets: ["latin"], display: 'swap' });
 
@@ -33,6 +34,7 @@ export default function RootLayout({
           <CartProvider>
             <Navbar />
             <main className="flex-grow max-w-5xl mx-auto w-full">{children}</main>
+            <BG/>
             <Footer />
             <MobileTabBar />
           </CartProvider>

@@ -5,6 +5,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { useRef, useEffect } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Image from "next/image";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -45,8 +46,16 @@ export default function Footer() {
             href="/"
             className="flex items-center gap-2 mb-6 group text-white"
           >
-            <div className="bg-green-700 text-white p-2 rounded-xl group-hover:bg-green-600 transition-colors">
-              <Sprout className="w-6 h-6" />
+            <div className="p-2 rounded-xl">
+              <div className="p-1.5 rounded-lg ">
+                <Image
+                  src={"/images/digitalmandi.png"}
+                  className="h-12 w-15"
+                  width={40}
+                  height={40}
+                  alt="Logo"
+                />
+              </div>
             </div>
             <span className="text-2xl font-black tracking-tight">
               Digital Mandi

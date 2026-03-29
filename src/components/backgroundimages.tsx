@@ -9,14 +9,14 @@ export default function BG() {
         className="h-60 w-50 rotate-70 translate-y-120"
         width={100}
         height={100}
-        alt="img"
+        alt="imgs"
       />
       <Image
         src={"/images/plant.png"}
         className="w-50 h-60 -rotate-90 translate-y-4"
         width={100}
         height={100}
-        alt="img"
+        alt="imgs"
       />
    </div>
 

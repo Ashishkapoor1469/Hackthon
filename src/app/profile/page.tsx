@@ -40,7 +40,7 @@ export default function ProfilePage() {
   }
 
   return (
-    <div className="flex flex-col min-h-[85vh] pt-8 pb-16 px-4 max-w-4xl mx-auto w-full">
+    <div className="flex z-30 flex-col min-h-[85vh] pt-8 pb-16 px-4 max-w-4xl mx-auto w-full">
       <div className="mb-10 flex flex-col items-center">
         <div 
           className="w-24 h-24 bg-green-100 rounded-full flex items-center justify-center mb-4 border-4 border-green-50 shadow-sm relative text-green-700 cursor-pointer overflow-hidden group"
